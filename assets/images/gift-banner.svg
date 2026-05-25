@@ -1,0 +1,30 @@
+<svg width="282" height="292" viewBox="0 0 282 292" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="282" height="292" rx="16" fill="#2963A3"/>
+  <path d="M0 0H282V292H0V0Z" fill="#2963A3"/>
+  <path d="M0 0H282V292H0V0Z" fill="url(#paint0_radial)"/>
+  <text x="32" y="88" fill="white" font-family="Montserrat, Arial, sans-serif" font-size="32" font-weight="700">
+    <tspan x="32" dy="0">Дарите</tspan>
+    <tspan x="32" dy="44">заботу</tspan>
+  </text>
+  <rect x="52" y="178" width="78" height="64" rx="8" fill="#FF6B6B" transform="rotate(-12 52 178)"/>
+  <rect x="52" y="202" width="78" height="14" fill="#FFD166" transform="rotate(-12 52 202)"/>
+  <rect x="84" y="170" width="14" height="64" fill="#FFD166" transform="rotate(-12 84 170)"/>
+  <rect x="140" y="168" width="86" height="70" rx="8" fill="#FFD166" transform="rotate(12 140 168)"/>
+  <rect x="139" y="194" width="86" height="14" fill="#03B2A5" transform="rotate(12 139 194)"/>
+  <rect x="176" y="176" width="14" height="70" fill="#03B2A5" transform="rotate(12 176 176)"/>
+  <path d="M88 166C70 137 112 129 111 162C116 130 156 143 126 166" stroke="#FFCF56" stroke-width="8" stroke-linecap="round"/>
+  <path d="M182 154C165 125 206 117 205 150C210 118 250 131 220 154" stroke="#FF6B6B" stroke-width="8" stroke-linecap="round"/>
+  <g opacity="0.7" stroke="#03B2A5" stroke-width="3" stroke-linecap="round">
+    <path d="M62 36L66 48"/>
+    <path d="M104 30L106 42"/>
+    <path d="M220 36L214 48"/>
+    <path d="M238 92L250 98"/>
+    <path d="M28 114L40 110"/>
+  </g>
+  <defs>
+    <radialGradient id="paint0_radial" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(230 238) rotate(-146.31) scale(260 217)">
+      <stop stop-color="#22518E"/>
+      <stop offset="1" stop-color="#2963A3" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+</svg>
